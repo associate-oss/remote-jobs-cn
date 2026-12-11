@@ -1,3 +1,46 @@
+FUELEMY
+Job Description - Software Developer
+Objective: To build, maintain and improve Fuelemy’s fuel payments and fleet management platform through reliable full-stack development, integrations, testing and technical
+ownership.
+Position Title Software Developer - Product &
+Full-Stack Development Level
+Reporting Manager RM's Designation
+Department Product & Technology Location Remote
+Travel Requirement Not Required Role Type Full-Time
+Key Performance Indicators
+1. Product Development & Full-Stack Engineering
+Translate product and business requirements into technical tasks; assess feasibility and prioritise work with the founding team.
+Develop, maintain and improve frontend and backend features, ensuring usability and compatibility with existing functionality.
+Take features from implementation through testing and release.
+2. APIs, Databases & Payment Integrations
+Build and troubleshoot REST API flows, authentication, database queries and data relationships.
+Integrate third-party services such as payment gateways, authentication and notifications; manage webhooks, transaction statuses and reconciliation.
+Maintain accurate transaction records, reliable data flow and appropriate handling of failed or duplicate requests.
+3. Testing, Deployment & Maintenance
+Test features and existing workflows through functional, integration, regression and basic performance testing.
+Manage version control, configuration, deployment and releases; maintain clear technical documentation.
+Monitor application behaviour and resolve bugs or production issues promptly.
+4. Troubleshooting, Architecture & Security
+Investigate issues across frontend, backend, databases and external services; identify root causes rather than relying on temporary fixes.
+Understand application architecture and dependencies; recommend improvements for performance, maintainability, security and scalability.
+Apply sound coding, testing and access-control practices and help prevent changes from breaking existing functionality.
+5. Collaboration, Documentation & Ownership
+Work to align development with product priorities and business objectives.
+Communicate timelines, technical risks and dependencies clearly; coordinate feature development, bug fixes and releases.
+Own assigned modules end to end and continuously improve product quality and reliability.
+6. What We Are Looking For
+A product-minded engineer who understands how frontend, backend, APIs, databases and integrations work together.
+Someone who independently investigates problems, checks downstream impact and protects existing workflows.
+A reliable owner who can manage changing priorities and take responsibility for quality in an early-stage startup.
+7. Good to Have / Additional Preferred Skills
+Experience with SaaS, fintech, payment systems or B2B products; familiarity with payment gateways, webhooks and transaction reconciliation.
+Knowledge of application security, authentication/authorisation and role-based access control.
+Experience with automated testing, CI/CD, monitoring/error tracking, mobile integrations or POS/third-party hardware.
+8. Why Join Fuelemy?
+Work directly with the founding team and contribute to technical and product decisions.
+Build a real-world platform addressing fuel payments, fleet management, transaction workflows and business automation.
+Take end-to-end ownership and help shape an early-stage technology product as it grows.
+**Apply at: https://tinyurl.com/mrc4fj2p**
 
 # 国内远程办公招聘
 
